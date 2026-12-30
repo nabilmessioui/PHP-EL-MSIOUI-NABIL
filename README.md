@@ -1,9 +1,9 @@
 # Gestion de bibliothèque
 
-**Étudiant(e) :** NOM PRÉNOM
+**Étudiant(e) :** EL MSIOUI NABIL , GI 2éme année 
 
 ## Description et objectifs
-Application web pour gérer les livres, les adhérents et les emprunts d'une bibliothèque.
+Site web pour gérer les livres, les adhérents et les emprunts d'une bibliothèque.
 
 ## Technologies
 HTML, CSS, PHP 8 (PDO), MySQL.
